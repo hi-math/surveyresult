@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "surveyData": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
